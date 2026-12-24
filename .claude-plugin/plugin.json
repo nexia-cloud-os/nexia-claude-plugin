@@ -1,0 +1,11 @@
+{
+  "name": "nexia",
+  "version": "0.1.2",
+  "description": "Find Nexia records, inspect files and workflows, and review approvals in your connected workspace.",
+  "author": {
+    "name": "Amuz Co.,LTD",
+    "email": "support@nexia.to",
+    "url": "https://nexia.to"
+  },
+  "homepage": "https://nexia.to"
+}

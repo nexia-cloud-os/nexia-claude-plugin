@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nexia": {
+      "type": "http",
+      "url": "https://mcp.nexia.to"
+    }
+  }
+}
