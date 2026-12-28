@@ -2,7 +2,7 @@
   "mcpServers": {
     "nexia": {
       "type": "http",
-      "url": "https://mcp.nexia.to"
+      "url": "https://mcp.nexia.to/"
     }
   }
 }
