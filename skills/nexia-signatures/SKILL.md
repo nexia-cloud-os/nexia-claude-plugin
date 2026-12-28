@@ -3,7 +3,7 @@ name: nexia-signatures
 description: Inspect, prepare, send, resend, reissue or cancel Nexia electronic signature requests, including batches. Never sign for another person.
 ---
 
-Use the current tool list. If signature.request.status appears inside signature.operations.read, call that group with only "signature.request.status" inside arguments, mapped to its input object. Apply the same rule to other grouped operations. For grouped changes keep client_request_id and any outer scope fields outside arguments. Use direct tools as listed. Check mcp.operation.describe when available if inputs are unclear. Never switch routes to bypass a denial.
+Use direct tools as listed. If signature.request.status appears inside signature.operations.read, first get its schema with mcp.operation.describe. For *.operations.* calls, set exactly one key inside arguments. Use the operation name as that key and its input object as the value. Never add a separate operation field. For changes in these groups keep client_request_id and any outer scope fields outside arguments. Never switch routes to bypass a denial.
 
 Use signature.request.list for unknown sent IDs, signature.request.status for progress and allowed actions, signature.request.timeline for events and signature.signed_document.read for completed documents. Stop on denial. For an unsent draft use signature.request.read. Check signature.request.current before creating a one-time draft with signature.request.prepare. Confirm draft creation or rendering before writing. Use signature.request.preview for the saved revision. Review the saved revision and confirm recipients in order, channel, authentication and expiry before signature.request.send.
 
