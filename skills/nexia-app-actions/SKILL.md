@@ -1,6 +1,6 @@
 ---
 name: nexia-app-actions
-description: Discover or run a business operation specific to an installed Nexia app. Prefer dedicated tools for platform workflows and personal leave guidance for the caller's attendance.
+description: Discover or run a business operation specific to a Nexia app in the current workspace. Prefer dedicated tools for platform workflows and personal leave guidance for the caller's attendance.
 ---
 
 Use app.action.catalog with the exact action_key if known, otherwise a focused semantic_query. For personal requests use subject_population=self. Reuse a complete authorized match. Fetch an exact key if a summary lacks the operation or digest. With no match, refine terminology once without changing the subject or scope. A missing operation is not an empty business result. On denial stop. Never try another tool to bypass it.

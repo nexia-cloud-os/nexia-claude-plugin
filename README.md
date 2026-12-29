@@ -6,7 +6,7 @@ With your permission, Claude can create, update and delete records, publish post
 
 ## Getting started
 
-Sign in with your Nexia account and review the requested access. Your installed apps, organization permissions, and connection scopes determine which tools and data you can use.
+Sign in with your Nexia account and review the requested access. The apps in your workspace, your organization permissions, and the connection scopes determine which tools and data you can use.
 
 Try asking Claude to list pending approvals, summarize an attached document, or find a published policy and cite its source. For changes, check the workspace, target, and proposed values before confirming. If the outcome is unclear, verify the current state before trying again.
 
